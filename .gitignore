@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Cursor
+.cursor/
+
+# 測試輸出
+*.out
+*.log
+
+# 壓縮檔（繳交用）
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# 臨時檔案
+*.tmp
+*.bak
+*.swp
+*~.nib
+
+# 編譯檔案
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
